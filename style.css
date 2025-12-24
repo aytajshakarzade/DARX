@@ -393,4 +393,7 @@ footer {
         grid-template-columns: auto auto;
         text-align: initial;
     }
+      #phone {
+        margin: 9px;
+    }
 }
