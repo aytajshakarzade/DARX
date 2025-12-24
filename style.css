@@ -1,0 +1,396 @@
+:root {
+    --mavi: #2096da;
+    --boz: #1a1a1a;
+}
+
+header {
+    background: var(--boz);
+    border-bottom: 5px solid var(--mavi) !important;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+#logo {
+    background: var(--mavi);
+    display: grid;
+    align-content: center;
+    justify-content: center;
+}
+
+menu li a {
+    color: white;
+    display: inline-block;
+    text-transform: uppercase;
+    padding: 5px;
+    font-size: 20px;
+}
+
+nav {
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: 50px auto auto;
+}
+
+#phone {
+    color: #7c7c7c;
+}
+
+#icons1 {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+    gap: 4px;
+    justify-content: center;
+    padding: 5px;
+}
+
+#icons1 a {
+    color: #7f7f7f;
+    background: #2c2d2c;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    display: grid;
+    align-content: center;
+    justify-content: center;
+}
+
+.contact {
+    padding: 5px;
+}
+
+main {
+    background: url(img/mainbg.jpg);
+    padding: 46px 0 120px 0;
+    padding: 30px 0 80px 0 !important;
+}
+
+main .container {
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows:
+        50vh 50vh 100vh 50vh 50vh 50vh 50vh 50vh 50vh 50vh 100vh 50vh 50vh 50vh 50vh 50vh;
+    gap: 15px;
+}
+
+#a2 {
+    background: url("../img/img2.jpg") center/cover;
+}
+
+#a3 {
+    background: url("../img/img3.jpg") center/cover;
+}
+
+#a4 {
+    background: url("../img/img4.jpg") center/cover;
+}
+
+#a5 {
+    background: url("../img/img5.jpg") center/cover;
+}
+
+#a6 {
+    background: url("../img/img6.jpg") center/cover;
+}
+
+#a8 {
+    background: url("../img/img8.jpg") center/cover;
+}
+
+#a10 {
+    background: url("../img/img10.jpg") center/cover;
+}
+
+#a11 {
+    background: url("../img/img11.jpg") center/cover;
+}
+
+#a12 {
+    background: url("../img/img12.jpg") center/cover;
+}
+
+#a13 {
+    background: url("../img/img13.jpg") center/cover;
+}
+
+#a16 {
+    background: url("../img/img16.jpg") center/cover;
+}
+
+#a1,
+#a7,
+#a9,
+#a14,
+#a15 {
+    display: grid;
+    align-content: center;
+    justify-content: center;
+    background: linear-gradient(#15151580, #15151580);
+}
+
+.line-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.line {
+    width: 55px;
+    height: 1px;
+    background: #303030;
+}
+
+.text p {
+    font-size: 24px;
+    line-height: 30px;
+    color: #777777;
+    font-style: italic;
+    font-family: "Georgia";
+    text-align: center;
+    padding: 30px 20px;
+}
+footer {
+  position: relative;
+}
+
+#footerboz {
+  background: var(--boz);
+  padding: 10px;
+}
+
+.footer-socials {
+  position: absolute;
+  top: -50px;
+  left: 0;
+  width: 100%;
+}
+
+#icons2 {
+  display: grid;
+  grid-template-columns: auto auto auto auto auto auto auto;
+  justify-content: space-between;
+  padding: 3px;
+}
+
+#icons2 a {
+  display: grid;
+  align-content: center;
+  justify-content: center;
+  background: linear-gradient(#25252580, #25252580);
+  width: 40px;
+  height: 40px;
+  font-size: 25px;
+  border-radius: 50%;
+  color: #7f7c7c;
+}
+
+.footer-content {
+  padding-top: 100px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: auto;
+  gap: 30px;
+}
+
+.content h4 {
+  font-size: 18px;
+  color: #c5c5c5;
+  font-weight: 400;
+  font-family: "Caviar Dreams";
+  text-transform: uppercase;
+}
+
+.flickr {
+  display: grid;
+  align-content: center;
+  justify-content: center;
+  grid-template-columns: auto auto auto;
+  gap: 1px;
+  margin-top: 30px;
+}
+
+.flickr img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 5px solid #333;
+  transition: 0.3s;
+}
+
+.posts {
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+  gap: 1px;
+  margin-top: 20px;
+}
+
+.post-item {
+  display: flex;
+}
+
+.post-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 5px solid #333;
+}
+
+.post-text {
+  padding: 10px;
+  font-size: 14px;
+  line-height: 20px;
+  color: #c5c5c5;
+  font-family: "MuseoModerno";
+}
+
+.post-text span {
+  text-transform: uppercase;
+}
+
+.stay-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.stay-form input {
+  background: #262626;
+  border: none;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.stay-form input::placeholder {
+  color: #c3c2c2;
+}
+
+.stay-form button {
+  background: #252525;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  align-self: flex-end;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#footer-mavi {
+  background: var(--mavi);
+  padding: 10px;
+}
+
+.footer-bottom {
+  display: grid;
+  grid-template-columns: auto;
+  text-align: center;
+}
+
+.footer-menu li {
+  list-style: none;
+  font-size: 14px;
+  color: #fff;
+  font-weight: 400;
+  font-family: "Caviar Dreams";
+  text-transform: uppercase;
+  padding: 7px 11px;
+}
+
+.copyright {
+  display: grid;
+  align-content: center;
+  justify-content: end;
+  font-size: 14px;
+  color: #fff;
+  font-weight: 400;
+  font-family: "Caviar Dreams";
+}
+
+@media only screen and (min-width: 768px) {
+    .container {
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    nav {
+        grid-template-columns: 130px auto;
+        grid-template-rows: 65px 30px;
+    }
+
+    #logo {
+        grid-area: 1 / 1 / span 2 / span 1;
+    }
+
+    #contact {
+        grid-area: 1 / 2 / 2 / 3;
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: end;
+    }
+
+    menu {
+        grid-area: 2 / 2 / 3 / 3;
+        display: grid;
+        grid-template-columns: auto auto auto auto auto;
+        justify-content: end;
+        gap: 15px;
+    }
+
+    menu li a.active,
+    menu li a:hover {
+        background: var(--mavi);
+    }
+
+    main .container {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+        grid-template-rows: 210px 210px 210px 210px 210px;
+    }
+
+    .photo {
+        opacity: 0.5;
+        transition: opacity 0.3s ease;
+    }
+
+    .photo:hover {
+        opacity: 1;
+    }
+
+    #a3 {
+        grid-area: 1 / 3 / span 2 / span 1;
+    }
+
+    #a10 {
+        grid-area: 3 / 3 / span 1 / span 2;
+    }
+
+    #a11 {
+        grid-area: 4 / 1 / span 2 / span 1;
+    }
+
+    #a16 {
+        grid-area: 5 / 3 / span 1 / span 2;
+    }
+
+    .footer-menu li {
+        display: inline-block;
+    }
+
+    #icons2 a {
+        width: 80px;
+        height: 80px;
+        font-size: 38px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer-bottom {
+        display: grid;
+        grid-template-columns: auto auto;
+        text-align: initial;
+    }
+}
